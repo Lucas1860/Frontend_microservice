@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Блог</title>
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/main_style.css">
+    <script src="js/logout.js" defer></script>
+    <script src="js/posts.js" defer></script>
+</head>
+<body>
+
+<header>
+    
+    <nav>
+        <ul>
+            <li id="loginLink"><a href="login.html">Войти</a></li>
+            <li id="createPostLink" style="display:none">
+                <a href="create-post.html"> Написать пост</a>
+            </li>
+
+            <li id="logoutButton" style="display:none">
+                <a href="#" onclick="logout()">Выйти</a>
+            </li>
+            
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Лента постов</h2>
+    <div id="posts"></div>
+</main>
+
+<footer>
+    <p id="footertext">&copy; CMS Блог   Авдалян Э.А.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+.post-item, .comment {
+    background: #eee;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.post-actions button {
+    margin-right: 10px;
+}
+
+textarea, input {
+    width: 100%;
+    margin-bottom: 10px;
+}
